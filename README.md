@@ -2,77 +2,49 @@
 
 **Engenheiro de Software Full Stack** · Curitiba, Brasil 🇧🇷
 
-Construo produtos de ponta a ponta, do banco de dados à API, à interface e ao deploy. Hoje meu foco é **agentes de IA e integrações (MCP)** em produção. Antes disso, passei por NOC de provedores de internet, o que me deixou com uma regra: confiabilidade vem primeiro.
+Construo produtos de ponta a ponta, do banco de dados ao deploy. Hoje meu foco é **agentes de IA e integrações (MCP)** em produção. Vim do NOC de provedores de internet, e daí vem minha regra: confiabilidade primeiro.
 
-*Full stack software engineer with 5+ years of experience, currently building AI agents and MCP integrations. Based in Curitiba, Brazil.*
+*Full stack engineer with 5+ years of experience, building AI agents and MCP integrations. Curitiba, Brazil.*
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-diego.testi-B4F461?style=for-the-badge&labelColor=111)](https://portifolio-tesit.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-testi)
 [![E-mail](https://img.shields.io/badge/-E--mail-333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ditedisi@gmail.com)
+[![TESIT LABS](https://img.shields.io/badge/-TESIT%20LABS-111?style=for-the-badge)](https://www.tesit.com.br)
 
-## Em números
-
-- **5+ anos** de experiência em desenvolvimento
-- **3.000+ clientes ativos** em uma plataforma de vendas que projetei e construí do zero
-- **10+ provedores de internet** atendidos com integrações e chatbots
-- **3 dias → minutos** no faturamento mensal que automatizei, antes feito à mão em planilhas
+**5+ anos** de experiência · **3.000+ clientes** na plataforma de vendas que construí do zero · **10+ provedores** atendidos · faturamento que caiu de **3 dias para minutos**
 
 ## Experiência
 
 | Período | Cargo e empresa | Destaques |
 |---|---|---|
-| **Jul 2025 — atual** | Engenheiro de Software Full Stack · **Matrix Go** | Do zero à produção em uma plataforma de agentes de IA; automação do faturamento de clientes; processo de PRs, governança de deploy e workflows de validação |
-| **Abr 2023 — Jul 2025** | Desenvolvedor Pleno, Referência Técnica · **LOVIZ** | Projetei e construí do zero a plataforma de vendas de rede neutra, hoje com 3.000+ clientes ativos; liderei 2 desenvolvedores júnior |
-| **Jan 2022 — Mar 2023** | Desenvolvedor Trainee → Júnior · **Matrix do Brasil** | Integrações REST com vários ERPs e chatbots em Node.js usados por 10+ provedores; promovido antes do prazo |
-| **Nov 2020 — Jan 2022** | Técnico de Redes (NOC) · **Matrix do Brasil** | Monitoramento de 10+ provedores (Zabbix), configuração de Mikrotik e Huawei |
+| **2025 — atual** | Engenheiro de Software Full Stack · **Matrix Go** | Plataforma de agentes de IA do zero à produção, plataforma de servidores MCP, automação de faturamento |
+| **2023 — 2025** | Desenvolvedor Pleno, Referência Técnica · **LOVIZ** | Plataforma de vendas de rede neutra (veja abaixo); liderei 2 desenvolvedores júnior |
+| **2022 — 2023** | Desenvolvedor Trainee → Júnior · **Matrix do Brasil** | Integrações com ERPs e chatbots em Node.js para 10+ provedores |
+| **2020 — 2022** | Técnico de Redes (NOC) · **Matrix do Brasil** | Monitoramento de 10+ provedores, Mikrotik e Huawei |
 
 ## Destaque: plataforma de vendas de rede neutra
 
-**LOVIZ · 2023 — 2025 · Desenvolvedor Pleno e Referência Técnica**
+**LOVIZ · 2023 — 2025.** Plataforma interna de venda de planos de internet, projetada e construída por mim do zero, da negociação do vendedor até a ativação do cliente na rede.
 
-Plataforma interna de venda de planos de internet em rede neutra, projetada e construída por mim do zero: da negociação feita pelo vendedor até a ativação do cliente na rede, sem etapas manuais no meio.
+`Negociação → Validação e comissão → Provisionamento na OLT → ERP e financeiro`
 
-```
-Negociação  →  Validação e comissão  →  Provisionamento na OLT  →  ERP e financeiro
-```
+- **Comissões e validação** das negociações calculadas automaticamente
+- **Provisionamento e desprovisionamento nas OLTs** sem acionar o NOC, onde a experiência anterior em redes fez diferença
+- **Integrações em tempo real** com ERP (Voalle), V.tal e provedores de SVA
+- **Resultado:** 3.000+ clientes ativos · Vue.js, Node.js, Express, MySQL
 
-**O que eu fiz**
-- Desenhei a arquitetura e as regras de negócio, incluindo a validação das negociações e o **cálculo automático de comissões** dos vendedores
-- Automatizei o **provisionamento e o desprovisionamento nas OLTs**, sem precisar acionar o NOC. Foi onde a minha experiência anterior como técnico de redes fez diferença
-- Integrei em tempo real vendas, operações e financeiro com o ERP (**Voalle**), a **V.tal** e provedores de SVA
-- Atuei como referência técnica: **liderei 2 desenvolvedores júnior**, com code review, planejamento de sprints e acompanhamento do ciclo completo de cada entrega
+## Projetos no ar
 
-**Resultado:** a plataforma escalou para **3.000+ clientes ativos**.
+**Produtos:** [Hub Menu](https://hubmenu.com.br) (cardápio digital para restaurantes) · [Barbaky](https://barbaki.vercel.app) (agendamento para barbearias) · [Radiantty Orders](https://radiantty-orders.vercel.app) (sistema de pedidos) · [CurrículoAI](https://smart-cv-digotestis-projects.vercel.app) (currículos com IA)
 
-**Stack:** Vue.js, Node.js, Express, MySQL
+**Sites e landing pages:** [LigorioTec](https://ligoriotec.com.br) · [The Brookies](https://www.thebrookies.com.br) · [Hotel Caminho do Mar](https://caminho-do-mar-digital.vercel.app) · [Fusion Garage](https://fusiongarage.vercel.app) · [PM Projetos](https://pmprojetos.vercel.app) · [Nexoz](https://nexoz-lp.vercel.app) · [ZClean](https://zclean-tesit.vercel.app) · [Carlos Ark Tattoo](https://carlosark-lp.vercel.app) · [Clínica de implantodontia](https://natasha-gandelman.vercel.app) · [Jeito Nobre](https://nobre-carnes-gourmet.vercel.app)
 
-## Outros projetos recentes
-
-> A maior parte do meu código é de produtos de empresas e de clientes, então fica em repositórios privados. O [portfólio](https://portifolio-tesit.vercel.app) tem os detalhes.
-
-| Projeto | O que é | Stack |
-|---|---|---|
-| **Plataforma de agentes de IA** (2025 —) | SaaS em que empresas criam assistentes virtuais, conectam canais como WhatsApp e treinam cada assistente com a própria base de conhecimento. Participei do primeiro commit até a produção. | React, TypeScript, Node.js, Supabase |
-| **Plataforma de servidores MCP** (2026) | Transforma a documentação de APIs de clientes em servidores MCP versionados e seguros, servidos por URL autenticada para os agentes. | MCP, TypeScript, Node.js, Docker |
-| **Automação de faturamento** (2025) | Concilia o consumo de WhatsApp Business reportado pela Meta com o consumo real de cada cliente e gera o faturamento mensal. Substituiu um processo manual de 3 dias em planilhas. | Next.js, Fastify, PostgreSQL |
+> O código desses projetos é privado, porque pertence a empresas e clientes.
 
 ## Stack
 
-| | |
-|---|---|
-| **Linguagens** | TypeScript · JavaScript · SQL · Bash |
-| **Front-end** | React · Next.js · Vue.js · Tailwind CSS |
-| **Back-end e dados** | Node.js · Express · Fastify · REST · WebSockets · PostgreSQL · MySQL · Redis |
-| **IA e cloud** | Agentes de IA · MCP · AWS · Docker · GitHub Actions |
-| **Qualidade** | Jest · Vitest · Code Review · CI/CD · Scrum |
+**Linguagens:** TypeScript, JavaScript, SQL, Bash · **Front-end:** React, Next.js, Vue.js, Tailwind
+**Back-end:** Node.js, Express, Fastify, PostgreSQL, MySQL, Redis · **IA e cloud:** agentes de IA, MCP, AWS, Docker, CI/CD
 
-## Código aberto e estudos
+## Estudos
 
-| Repositório | O que é |
-|---|---|
-| [next-masterclass](https://github.com/digo-testi/next-masterclass) | App full stack com Next.js 16, Drizzle ORM e PostgreSQL em Docker, da Next.js Masterclass (Full Stack Club) |
-| [code-start](https://github.com/digo-testi/code-start) | Exercícios dos módulos de HTML, CSS e Git, revisando os fundamentos de front-end do zero |
-
-## Freelas e projetos sob medida
-
-Atendo clientes pela **[TESIT LABS](https://www.tesit.com.br)**: sites com SEO local, automações com IA e sistemas sob medida.
+[next-masterclass](https://github.com/digo-testi/next-masterclass) (Next.js 16, Drizzle e PostgreSQL) · [code-start](https://github.com/digo-testi/code-start) (HTML, CSS e Git)
