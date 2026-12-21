@@ -17,16 +17,44 @@ Construo produtos de ponta a ponta, do banco de dados à API, à interface e ao 
 - **10+ provedores de internet** atendidos com integrações e chatbots
 - **3 dias → minutos** no faturamento mensal que automatizei, antes feito à mão em planilhas
 
-## Trabalho recente
+## Experiência
 
-> A maior parte do meu código é de produtos de empresas e de clientes, então fica em repositórios privados. Os casos abaixo mostram o que construí e o impacto, e o [portfólio](https://portifolio-tesit.vercel.app) tem os detalhes.
+| Período | Cargo e empresa | Destaques |
+|---|---|---|
+| **Jul 2025 — atual** | Engenheiro de Software Full Stack · **Matrix Go** | Do zero à produção em uma plataforma de agentes de IA; automação do faturamento de clientes; processo de PRs, governança de deploy e workflows de validação |
+| **Abr 2023 — Jul 2025** | Desenvolvedor Pleno, Referência Técnica · **LOVIZ** | Projetei e construí do zero a plataforma de vendas de rede neutra, hoje com 3.000+ clientes ativos; liderei 2 desenvolvedores júnior |
+| **Jan 2022 — Mar 2023** | Desenvolvedor Trainee → Júnior · **Matrix do Brasil** | Integrações REST com vários ERPs e chatbots em Node.js usados por 10+ provedores; promovido antes do prazo |
+| **Nov 2020 — Jan 2022** | Técnico de Redes (NOC) · **Matrix do Brasil** | Monitoramento de 10+ provedores (Zabbix), configuração de Mikrotik e Huawei |
+
+## Destaque: plataforma de vendas de rede neutra
+
+**LOVIZ · 2023 — 2025 · Desenvolvedor Pleno e Referência Técnica**
+
+Plataforma interna de venda de planos de internet em rede neutra, projetada e construída por mim do zero: da negociação feita pelo vendedor até a ativação do cliente na rede, sem etapas manuais no meio.
+
+```
+Negociação  →  Validação e comissão  →  Provisionamento na OLT  →  ERP e financeiro
+```
+
+**O que eu fiz**
+- Desenhei a arquitetura e as regras de negócio, incluindo a validação das negociações e o **cálculo automático de comissões** dos vendedores
+- Automatizei o **provisionamento e o desprovisionamento nas OLTs**, sem precisar acionar o NOC. Foi onde a minha experiência anterior como técnico de redes fez diferença
+- Integrei em tempo real vendas, operações e financeiro com o ERP (**Voalle**), a **V.tal** e provedores de SVA
+- Atuei como referência técnica: **liderei 2 desenvolvedores júnior**, com code review, planejamento de sprints e acompanhamento do ciclo completo de cada entrega
+
+**Resultado:** a plataforma escalou para **3.000+ clientes ativos**.
+
+**Stack:** Vue.js, Node.js, Express, MySQL
+
+## Outros projetos recentes
+
+> A maior parte do meu código é de produtos de empresas e de clientes, então fica em repositórios privados. O [portfólio](https://portifolio-tesit.vercel.app) tem os detalhes.
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| **Morpheus** (2025 —) | SaaS de IA em que empresas criam assistentes virtuais, conectam canais como WhatsApp e treinam cada assistente com a própria base de conhecimento. Participei do primeiro commit até a produção. | React, TypeScript, Node.js, Supabase |
-| **MCP Platform** (2026) | Transforma a documentação de APIs de clientes em servidores MCP versionados e seguros, servidos por URL autenticada para os agentes. | MCP, TypeScript, Node.js, Docker |
-| **Omini Invoice** (2025) | Gera o faturamento mensal conciliando o consumo de WhatsApp Business reportado pela Meta com o consumo real de cada cliente. | Next.js, Fastify, PostgreSQL |
-| **Marketplace de vendas** (2023 — 2025) | Plataforma interna de venda de planos de internet, com comissões automáticas, provisionamento nas OLTs sem intervenção humana e integração em tempo real com ERP. | Vue.js, Node.js, Express, MySQL |
+| **Plataforma de agentes de IA** (2025 —) | SaaS em que empresas criam assistentes virtuais, conectam canais como WhatsApp e treinam cada assistente com a própria base de conhecimento. Participei do primeiro commit até a produção. | React, TypeScript, Node.js, Supabase |
+| **Plataforma de servidores MCP** (2026) | Transforma a documentação de APIs de clientes em servidores MCP versionados e seguros, servidos por URL autenticada para os agentes. | MCP, TypeScript, Node.js, Docker |
+| **Automação de faturamento** (2025) | Concilia o consumo de WhatsApp Business reportado pela Meta com o consumo real de cada cliente e gera o faturamento mensal. Substituiu um processo manual de 3 dias em planilhas. | Next.js, Fastify, PostgreSQL |
 
 ## Stack
 
