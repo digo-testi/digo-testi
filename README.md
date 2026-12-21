@@ -46,6 +46,8 @@ Construo produtos de ponta a ponta, do banco de dados ao deploy. Hoje meu foco �
 **Linguagens:** TypeScript, JavaScript, SQL, Bash · **Front-end:** React, Next.js, Vue.js, Tailwind
 **Back-end:** Node.js, Express, Fastify, PostgreSQL, MySQL, Redis · **IA e cloud:** agentes de IA, MCP, AWS, Docker, CI/CD
 
-## Estudos
+## Código aberto e estudos
 
-[next-masterclass](https://github.com/digo-testi/next-masterclass) (Next.js 16, Drizzle e PostgreSQL) · [code-start](https://github.com/digo-testi/code-start) (HTML, CSS e Git)
+- [**mcp-postgres-server**](https://github.com/digo-testi/mcp-postgres-server): servidor MCP em TypeScript que dá a uma IA acesso somente leitura a um PostgreSQL, com testes que tentam burlar a proteção
+- [next-masterclass](https://github.com/digo-testi/next-masterclass): Next.js 16, Drizzle e PostgreSQL, da Next.js Masterclass
+- [code-start](https://github.com/digo-testi/code-start): HTML, CSS e Git
