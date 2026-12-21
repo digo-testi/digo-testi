@@ -6,6 +6,7 @@ Construo produtos de ponta a ponta, do banco de dados ao deploy. Hoje meu foco �
 
 *Full stack engineer with 5+ years of experience, building AI agents and MCP integrations. Curitiba, Brazil.*
 
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-diegotesti.dev-B4F461?style=for-the-badge&labelColor=111)](https://www.diegotesti.dev)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-testi)
 [![E-mail](https://img.shields.io/badge/-E--mail-333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ditedisi@gmail.com)
 [![TESIT LABS](https://img.shields.io/badge/-TESIT%20LABS-111?style=for-the-badge)](https://www.tesit.com.br)
@@ -34,9 +35,9 @@ Construo produtos de ponta a ponta, do banco de dados ao deploy. Hoje meu foco �
 
 ## Projetos no ar
 
-**Produtos:** [Hub Menu](https://hubmenu.com.br) (cardápio digital para restaurantes) · [Barbaky](https://barbaki.vercel.app) (agendamento para barbearias) · [Radiantty Orders](https://radiantty-orders.vercel.app) (sistema de pedidos) · [CurrículoAI](https://smart-cv-digotestis-projects.vercel.app) (currículos com IA)
+**Produtos:** [Hub Menu](https://www.hubmenu.com.br) (cardápio digital para restaurantes, [exemplo ao vivo](https://www.hubmenu.com.br/miltonquente)) · [Meu Mozin](https://www.meumozin.com.br) (presente personalizado para casais) · [Barbaky](https://barbaki.vercel.app) (agendamento para barbearias) · [Radiantty Orders](https://radiantty-orders.vercel.app) (sistema de pedidos) · [CurrículoAI](https://smart-cv-digotestis-projects.vercel.app) (currículos com IA)
 
-**Sites e landing pages:** [LigorioTec](https://ligoriotec.com.br) · [The Brookies](https://www.thebrookies.com.br) · [Hotel Caminho do Mar](https://caminho-do-mar-digital.vercel.app) · [Fusion Garage](https://fusiongarage.vercel.app) · [PM Projetos](https://pmprojetos.vercel.app) · [Nexoz](https://nexoz-lp.vercel.app) · [ZClean](https://zclean-tesit.vercel.app) · [Carlos Ark Tattoo](https://carlosark-lp.vercel.app) · [Clínica de implantodontia](https://natasha-gandelman.vercel.app) · [Jeito Nobre](https://nobre-carnes-gourmet.vercel.app)
+**Sites e landing pages:** [LigorioTec](https://ligoriotec.com.br) · [The Brookies](https://www.thebrookies.com.br) · [Hotel Caminho do Mar](https://caminho-do-mar-digital.vercel.app) · [Fusion Garage](https://fusiongarage.vercel.app) · [PM Projetos](https://pmprojetos.vercel.app) · [ThermoFrost](https://thermofrost.com.br) · [MTC Multimarcas](https://mtcmultimarcas.com.br) · [Nexoz](https://nexoz-lp.vercel.app) · [ZClean](https://zclean-tesit.vercel.app) · [Carlos Ark Tattoo](https://carlosark-lp.vercel.app) · [Clínica de implantodontia](https://natasha-gandelman.vercel.app) · [Jeito Nobre](https://nobre-carnes-gourmet.vercel.app)
 
 > O código desses projetos é privado, porque pertence a empresas e clientes.
 
