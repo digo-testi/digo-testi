@@ -1,34 +1,50 @@
-# Oi, eu sou o Diego 👋
+# Diego Testi
 
-Desenvolvedor full stack em Curitiba. Trabalho principalmente com **TypeScript, Next.js e Node.js**, construindo desde sites e landing pages até SaaS, automações e integrações com WhatsApp.
+**Engenheiro de Software Full Stack** · Curitiba, Brasil 🇧🇷
 
-Hoje estou reforçando a base de front-end (HTML, CSS e Git) e aprofundando em full stack com Next.js e banco de dados.
+Construo produtos de ponta a ponta, do banco de dados à API, à interface e ao deploy. Hoje meu foco é **agentes de IA e integrações (MCP)** em produção. Antes disso, passei por NOC de provedores de internet, o que me deixou com uma regra: confiabilidade vem primeiro.
 
-## Projetos
+*Full stack software engineer with 5+ years of experience, currently building AI agents and MCP integrations. Based in Curitiba, Brazil.*
 
-| Projeto | O que é |
-|---|---|
-| [Portfólio](https://portifolio-tesit.vercel.app) | Meu site pessoal, feito com Next.js 15, TypeScript e Tailwind v4 |
-| [Hub Menu](https://hubmenu.com.br) | SaaS B2B de cardápios digitais para restaurantes, com pedidos e assistente via WhatsApp |
-| [Tesit](https://tesit-tesit.vercel.app) | Site institucional com blog em MDX |
-| [code-start](https://github.com/digo-testi/code-start) | Exercícios e anotações do meu estudo de HTML, CSS e Git |
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-diego.testi-B4F461?style=for-the-badge&labelColor=111)](https://portifolio-tesit.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-testi)
+[![E-mail](https://img.shields.io/badge/-E--mail-333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ditedisi@gmail.com)
 
-> A maior parte do meu código é de projetos de clientes e produtos privados. Se quiser ver algo em detalhe, é só me chamar.
+## Em números
+
+- **5+ anos** de experiência em desenvolvimento
+- **3.000+ clientes ativos** em uma plataforma de vendas que projetei e construí do zero
+- **10+ provedores de internet** atendidos com integrações e chatbots
+- **3 dias → minutos** no faturamento mensal que automatizei, antes feito à mão em planilhas
+
+## Trabalho recente
+
+> A maior parte do meu código é de produtos de empresas e de clientes, então fica em repositórios privados. Os casos abaixo mostram o que construí e o impacto, e o [portfólio](https://portifolio-tesit.vercel.app) tem os detalhes.
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| **Morpheus** (2025 —) | SaaS de IA em que empresas criam assistentes virtuais, conectam canais como WhatsApp e treinam cada assistente com a própria base de conhecimento. Participei do primeiro commit até a produção. | React, TypeScript, Node.js, Supabase |
+| **MCP Platform** (2026) | Transforma a documentação de APIs de clientes em servidores MCP versionados e seguros, servidos por URL autenticada para os agentes. | MCP, TypeScript, Node.js, Docker |
+| **Omini Invoice** (2025) | Gera o faturamento mensal conciliando o consumo de WhatsApp Business reportado pela Meta com o consumo real de cada cliente. | Next.js, Fastify, PostgreSQL |
+| **Marketplace de vendas** (2023 — 2025) | Plataforma interna de venda de planos de internet, com comissões automáticas, provisionamento nas OLTs sem intervenção humana e integração em tempo real com ERP. | Vue.js, Node.js, Express, MySQL |
 
 ## Stack
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+| | |
+|---|---|
+| **Linguagens** | TypeScript · JavaScript · SQL · Bash |
+| **Front-end** | React · Next.js · Vue.js · Tailwind CSS |
+| **Back-end e dados** | Node.js · Express · Fastify · REST · WebSockets · PostgreSQL · MySQL · Redis |
+| **IA e cloud** | Agentes de IA · MCP · AWS · Docker · GitHub Actions |
+| **Qualidade** | Jest · Vitest · Code Review · CI/CD · Scrum |
 
-## Contato
+## Código aberto e estudos
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-testi-902b72223/)
-[![E-mail](https://img.shields.io/badge/-E--mail-333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ditedisi@gmail.com)
+| Repositório | O que é |
+|---|---|
+| [next-masterclass](https://github.com/digo-testi/next-masterclass) | App full stack com Next.js 16, Drizzle ORM e PostgreSQL em Docker, da Next.js Masterclass (Full Stack Club) |
+| [code-start](https://github.com/digo-testi/code-start) | Exercícios dos módulos de HTML, CSS e Git, revisando os fundamentos de front-end do zero |
+
+## Freelas e projetos sob medida
+
+Atendo clientes pela **[TESIT LABS](https://www.tesit.com.br)**: sites com SEO local, automações com IA e sistemas sob medida.
